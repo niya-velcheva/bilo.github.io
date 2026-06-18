@@ -1,0 +1,1 @@
+/* Models folder for application domain types */
